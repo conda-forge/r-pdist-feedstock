@@ -13,3 +13,4 @@ provider:
   linux_ppc64le: default
   osx_arm64: default
   win: default
+test: native_and_emulated
